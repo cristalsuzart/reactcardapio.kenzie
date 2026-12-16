@@ -28,4 +28,4 @@ Não é obrigatório, mas, caso você consiga, com base no que foi mostrado nos 
 
 ## Observação sobre a API
 
-A API original (`hamburgueria-kenzie-json-serve.herokuapp.com`) está fora do ar — o app foi removido do Heroku (o Heroku encerrou o plano gratuito). Como alternativa, os dados dos produtos foram colocados em `public/products.json`, mantendo exatamente a mesma estrutura (`id`, `name`, `category`, `price`, `img`) esperada pelos componentes. A aplicação busca esse arquivo via `fetch("/products.json")`, então toda a lógica de `useEffect`, `fetch` e tratamento de dados continua igual à que seria usada com a API real.
+A API original (`hamburgueria-kenzie-json-serve.herokuapp.com`) está fora do ar, o app foi removido do Heroku (o Heroku encerrou o plano gratuito). Como alternativa, os dados dos produtos foram colocados em `public/products.json`, mantendo exatamente a mesma estrutura (`id`, `name`, `category`, `price`, `img`) esperada pelos componentes. A aplicação busca esse arquivo via `fetch("/products.json")`, então toda a lógica de `useEffect`, `fetch` e tratamento de dados continua igual à que seria usada com a API real.

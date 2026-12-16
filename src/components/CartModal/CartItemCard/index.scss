@@ -1,0 +1,46 @@
+@use "../../../styles/variables" as v;
+
+.cart-item-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid v.$grey-100;
+}
+
+.cart-item-card__info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cart-item-card__image {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.cart-item-card__name {
+  font-size: 14px;
+  font-weight: 700;
+  color: v.$grey-600;
+}
+
+.cart-item-card__price {
+  font-size: 13px;
+  font-weight: 700;
+  color: v.$color-primary;
+}
+
+.cart-item-card__delete {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: v.$grey-300;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: v.$color-secondary;
+  }
+}

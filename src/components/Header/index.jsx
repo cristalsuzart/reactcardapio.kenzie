@@ -1,26 +1,34 @@
-import { useState } from "react";
 import Logo from "../../assets/Logo.svg";
 import { MdSearch, MdShoppingCart } from "react-icons/md";
+import "./index.scss";
 
-export const Header = () => {
-   const [value, setValue] = useState("");
-
+export const Header = ({ cartCount, onToggleCart, searchTerm, onSearchChange }) => {
    return (
-      <header>
-         <img src={Logo} alt="Logo Kenzie Burguer" />
-         <div>
-            <button>
-                <MdShoppingCart size={21} />
-                <span>0</span>
+      <header className="header">
+         <img className="header__logo" src={Logo} alt="Logo Kenzie Burguer" />
+         <div className="header__actions">
+            <button
+               className="header__cart-button"
+               type="button"
+               onClick={onToggleCart}
+               aria-label="Abrir carrinho de compras"
+            >
+               <MdShoppingCart size={21} />
+               <span className="header__cart-count">{cartCount}</span>
             </button>
-            <form>
+            <form
+               className="header__search"
+               onSubmit={(event) => event.preventDefault()}
+            >
                <input
+                  className="header__search-input"
                   type="text"
-                  value={value}
-                  onChange={(e) => setValue(e.target.value)}
+                  placeholder="Buscar produto"
+                  value={searchTerm}
+                  onChange={(event) => onSearchChange(event.target.value)}
                />
-               <button type="submit">
-                 <MdSearch size={21} />
+               <button className="header__search-button" type="submit">
+                  <MdSearch size={21} />
                </button>
             </form>
          </div>

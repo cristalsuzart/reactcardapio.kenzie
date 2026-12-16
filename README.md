@@ -25,3 +25,7 @@ Para o modal, será exigido um comportamento simples de abertura e fechamento, a
 
 ### 5. Desafio - Refine o comportamento do seu modal
 Não é obrigatório, mas, caso você consiga, com base no que foi mostrado nos conteúdos extras, aplique os comportamentos de: fechar ao clicar fora e fechar ao clicar na "Esc" em seu modal, de preferência trabalhando com a criação de hooks para cada um destes comportamentos. Você consegue!
+
+## Observação sobre a API
+
+A API original (`hamburgueria-kenzie-json-serve.herokuapp.com`) está fora do ar — o app foi removido do Heroku (o Heroku encerrou o plano gratuito). Como alternativa, os dados dos produtos foram colocados em `public/products.json`, mantendo exatamente a mesma estrutura (`id`, `name`, `category`, `price`, `img`) esperada pelos componentes. A aplicação busca esse arquivo via `fetch("/products.json")`, então toda a lógica de `useEffect`, `fetch` e tratamento de dados continua igual à que seria usada com a API real.

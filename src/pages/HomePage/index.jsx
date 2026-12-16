@@ -4,7 +4,9 @@ import { Header } from "../../components/Header";
 import { ProductList } from "../../components/ProductList";
 import "./index.scss";
 
-const PRODUCTS_API_URL = "https://hamburgueria-kenzie-json-serve.herokuapp.com/products";
+// API original (hamburgueria-kenzie-json-serve.herokuapp.com) está fora do ar (app removido do Heroku).
+// Substituída por um arquivo estático no próprio projeto, com a mesma estrutura de dados. Detalhes no README.
+const PRODUCTS_API_URL = "/products.json";
 const CART_STORAGE_KEY = "@hamburgueriaKenzie:cart";
 
 export const HomePage = () => {

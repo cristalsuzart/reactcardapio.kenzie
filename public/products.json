@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Hamburguer", "category": "Sanduíches", "price": 14.00, "img": "https://placehold.co/300x200/f2b880/333333?text=Hamburguer" },
+  { "id": 2, "name": "X-Burguer", "category": "Sanduíches", "price": 16.00, "img": "https://placehold.co/300x200/f2b880/333333?text=X-Burguer" },
+  { "id": 3, "name": "Big Kenzie", "category": "Sanduíches", "price": 20.00, "img": "https://placehold.co/300x200/f2b880/333333?text=Big+Kenzie" },
+  { "id": 4, "name": "Fanta Guaraná", "category": "Bebidas", "price": 5.00, "img": "https://placehold.co/300x200/ff8c3b/ffffff?text=Fanta" },
+  { "id": 5, "name": "Coca Cola", "category": "Bebidas", "price": 7.00, "img": "https://placehold.co/300x200/8b0000/ffffff?text=Coca+Cola" },
+  { "id": 6, "name": "McShake Ovomaltine", "category": "Sobremesas", "price": 10.00, "img": "https://placehold.co/300x200/8b5a2b/ffffff?text=Shake" }
+]
